@@ -14,7 +14,14 @@ p {
 }
 
 .card {
+<<<<<<< HEAD
  background-color: red;
 width: 350px;
 padding: 25px;
+=======
+ background-color: purple;
+  border: 1px solid #dddddd;
+  padding: 16px;
+  width: 300px;
+>>>>>>> branch-2
 }
