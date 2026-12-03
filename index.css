@@ -14,8 +14,7 @@ p {
 }
 
 .card {
-  background-color: #ffffff;
-  border: 1px solid #dddddd;
-  padding: 16px;
-  width: 300px;
+ background-color: lightblue;
+width: 350px;
+padding: 25px;
 }
